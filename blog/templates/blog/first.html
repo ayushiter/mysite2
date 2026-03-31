@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>{{page_title}}</title>
+    </head>
+    <body>
+        <h1>Hello {{user_name}} from {{city}}</h1>
+        <h2>Subjects i like :</h2>
+        <ul>
+            {% for s in sub%}
+                <li>{{s}}</li>
+            {% empty %}
+                <li>No subjects available</li>
+            {%endfor%}
+        </ul>
+    </body>
+</html>
